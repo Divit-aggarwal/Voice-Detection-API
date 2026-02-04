@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+torch
+numpy
+librosa
+transformers
+soundfile

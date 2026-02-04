@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments
+venv/
+sb_env/
+.env/
+
+# OS files
+.DS_Store
+
+# Data / Models
+samples/
+*.wav
+*.mp3
+
+# Logs
+*.log
+
+# Testing cache
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
